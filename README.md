@@ -29,7 +29,7 @@ ATLAS is a self-hosted benchmark infrastructure for evaluating LLM code generati
 
 ## Quick Links
 
-- 📖 [Quick Start](quick-start.md) — Get running in 5 minutes
+- 📖 [Quick Start](quick-start.md) — Get running 
 - 🏗️ [Architecture Overview](architecture.md) — System diagrams and data flows
 - 🔧 [Configuration](configuration.md) — All configuration options
 - 📡 [API Reference](api-reference.md) — HTTP endpoint documentation
